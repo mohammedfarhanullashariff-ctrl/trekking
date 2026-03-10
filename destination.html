@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Travels Clone</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8f8;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background-color: #008080;
+            color: white;
+            padding: 5px 50px;
+            display: flex;
+            gap: 20px;
+            font-size: 14px;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            padding: 10px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo-section img { height: 40px; }
+        
+        .search-container {
+            flex-grow: 1;
+            max-width: 400px;
+            margin: 0 50px;
+            position: relative;
+        }
+
+        .search-container input {
+            width: 100%;
+            padding: 8px 35px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+            background-color: #e0e0e0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        /* Hero / Destination Grid */
+        .hero-section {
+            background: url('Rectangle 33.png') no-repeat center center/cover;
+            padding: 60px 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 40px;
+            width: 85%;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .dest-card {
+            height: 150px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.3s;
+        }
+
+        .dest-card:hover { transform: scale(1.05); }
+
+        /* Footer */
+        footer {
+            background: rgba(200, 220, 220, 0.8);
+            padding: 40px 50px;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 30px;
+        }
+
+        .footer-col h3 { font-size: 18px; margin-bottom: 15px; border-bottom: 1px solid #888; display: inline-block; padding-bottom: 5px; }
+        .footer-col p, .footer-col li { font-size: 13px; color: #444; margin: 5px 0; list-style: none; }
+        .footer-col ul { padding: 0; }
+        
+        .company-name { font-family: 'cursive'; font-size: 28px; margin-bottom: 10px; }
+
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>📞 8546892544</span>
+        <span>✉️ info@auratravels.com</span>
+    </div>
+
+    <header>
+        <div class="logo-section"><img src="aura 1.png"></div>
+        <div class="search-container">
+            <input type="text" placeholder="Search destination...">
+        </div>
+        <nav>
+            <ul>
+                <li>Destination ⌵</li>
+                <li>Categories ⌵</li>
+                <li>About Us</li>
+            </ul>
+        </nav>
+        <button class="action-btn" onclick="index()">☰</button>
+    </header>
+
+    <section class="hero-section">
+        <div class="glass-panel">
+            <div class="dest-card" style="background-image: url('Rectangle\ 98.png')">kedarnath</div>
+            <div class="dest-card" style="background-image: url('Group\ 7.png')"></div>
+            <div class="dest-card" style="background-image: url('Group\ 9.png')"></div>
+            <div class="dest-card" style="background-image: url('Group\ 10.png')"></div>
+            
+            <div class="dest-card" style="background-image: url('Group\ 11.png')"></div>
+            <div class="dest-card" style="background-image: url('Group\ 12.png')"></div>
+            <div class="dest-card" style="background-image: url('Group\ 13.png')"></div>
+            <div class="dest-card" style="background-image: url('Group\ 14.png')"></div>
+            <div class="dest-card" style="background-image: url('Group\ 15.png')"></div>
+            <div class="dest-card" style="background-image: url('Group\ 16.png')"></div>
+            <div class="dest-card" style="background-image: url('Group\ 17.png')"></div>
+            <div class="dest-card" style="background-image: url('Group\ 18.png')"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-col">
+            <div class="company-name">Aura Travels</div>
+            <p>📞 8546892544</p>
+            <p>✉️ info@auratravels.com</p>
+            <p>📍 82/71 Electronic city, TC ward, bengaluru 560000</p>
+        </div>
+        
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><img src="Minus circle.png">Destination</li>
+                <li><img src="Minus circle.png">Categories</li>
+                <li><img src="Minus circle.png">About Us</li>
+                <li><img src="Minus circle.png">Payment Policy</li>
+                <li><img src="Minus circle.png">Cancellation Policy</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Categories</h3>
+            <ul>
+                <li><img src="Minus circle.png">Treks</li>
+                <li><img src="Minus circle.png">International</li>
+                <li><img src="Minus circle.png">Domestic Trips</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Destinat...</h3>
+            <ul>
+                <li><img src="Minus circle.png">Ooty</li>
+                <li><img src="Minus circle.png">Malaysia</li>
+                <li><img src="Minus circle.png">Kedarnath</li>
+                <li><img src="Minus circle.png">Kumara Parvatha</li>
+                <li><img src="Minus circle.png">Singapore</li>
+            </ul>
+        </div>
+    </footer>
+
+    <script>
+        function index(){
+            window.location.href = 'index.html'
+        }
+    </script>
+
+</body>
+</html>

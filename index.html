@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Travels | Explore the World</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inspiration&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-teal: #008080;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+        body {
+            /* Using the background style seen in the menu screenshot */
+            background: url('Rectangle 33.png') no-repeat center center/cover;
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .top-bar {
+            background: var(--primary-teal);
+            color: white;
+            padding: 8px 50px;
+            display: flex;
+            gap: 20px;
+            font-size: 14px;
+        }
+
+        nav {
+            background: white;
+            padding: 10px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo-area { display: flex; align-items: center; gap: 10px; }
+        
+        /* Styled the logo image to match the header height */
+        .logo-area img { 
+            height: 45px; 
+            width: auto;
+            object-fit: contain;
+        }
+
+        .search-bar {
+            background: #e0e0e0;
+            border-radius: 20px;
+            padding: 5px 15px;
+            display: flex;
+            align-items: center;
+            width: 300px;
+            margin-left: 20px;
+        }
+
+        .search-bar input { border: none; background: transparent; outline: none; width: 100%; }
+
+        .nav-icons { display: flex; gap: 20px; font-size: 22px; cursor: pointer; color: #333; }
+
+        .hero-section {
+            position: relative; 
+            display: flex;
+            justify-content: flex-end;
+            padding: 80px 100px;
+            flex-grow: 1;
+        }
+
+        .close-button {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 35px;
+            color: #000;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .close-button:hover {
+            transform: scale(1.1);
+            color: var(--primary-teal);
+        }
+
+        .menu-list {
+            text-align: right;
+            list-style: none;
+        }
+
+        .menu-list li {
+            font-size: 48px;
+            font-weight: 500;
+            margin-bottom: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+            border-bottom: 1px solid rgba(0,0,0,0.2);
+            color: #000;
+        }
+
+        .menu-list li:hover { color: var(--primary-teal); padding-right: 15px; }
+
+        footer {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(1px);
+            padding: 40px 80px;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        .footer-col h4 { margin-bottom: 20px; border-bottom: 1px solid #666; display: inline-block; }
+        .footer-col ul { list-style: none; font-size: 13px; line-height: 1.8; }
+        .footer-col ul li { display: flex; align-items: center; gap: 8px; }
+
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span><i class="fa-solid fa-phone"></i> 8546892544</span>
+        <span><i class="fa-solid fa-envelope"></i> info@auratravels.com</span>
+    </div>
+
+    <nav>
+        <div class="logo-area">
+            <img src="aura 1.png" alt="Aura Travels Logo">
+            <div class="search-bar">
+                <i class="fa-solid fa-location-dot" style="margin-right: 10px;"></i>
+                <input type="text" placeholder="Search destinations...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+        <div class="nav-icons">
+            <i class="fa-regular fa-circle-user" onclick="window.location.href='auth.html'"></i>
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="close-button">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+
+        <ul class="menu-list">
+            <li>Destinations</li>
+            <li>Category</li>
+            <li>About us</li>
+            <li>Payment Policy</li>
+            <li>Cancellation Policy</li>
+            <li>Contact Us</li>
+        </ul>
+    </div>
+
+    <footer>
+        <div class="footer-col">
+            <h2 style="font-family: 'Inspiration', cursive;">Aura Travels</h2>
+            <ul>
+                <li><i class="fa-solid fa-phone"></i> 8546892544</li>
+                <li><i class="fa-solid fa-envelope"></i> info@auratravels.com</li>
+                <li><i class="fa-solid fa-location-dot"></i> 82/71 Electronic city, TC ward, Bengaluru 560000</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><i class="fa-solid fa-circle-minus"></i> Destination</li>
+                <li><i class="fa-solid fa-circle-minus"></i> Categories</li>
+                <li><i class="fa-solid fa-circle-minus"></i> About us</li>
+                <li><i class="fa-solid fa-circle-minus"></i> Contact Us</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Categories</h4>
+            <ul>
+                <li><i class="fa-solid fa-circle-minus"></i> Treks</li>
+                <li><i class="fa-solid fa-circle-minus"></i> International Trips</li>
+                <li><i class="fa-solid fa-circle-minus"></i> Domestic Trips</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Destination</h4>
+            <ul>
+                <li><i class="fa-solid fa-circle-minus"></i> Dubai</li>
+                <li><i class="fa-solid fa-circle-minus"></i> Malaysia</li>
+                <li><i class="fa-solid fa-circle-minus"></i> Kedarnath</li>
+                <li><i class="fa-solid fa-circle-minus"></i> Singapore</li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
